@@ -1,0 +1,21 @@
+# FastAPI and server
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+
+# Data validation
+pydantic>=2.5.0
+
+# NLP
+spacy>=3.7.0
+
+# CORS support (included in FastAPI)
+# starlette>=0.27.0
+
+# Testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+httpx>=0.25.0
+
+# Development
+python-dotenv>=1.0.0
